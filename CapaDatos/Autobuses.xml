@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Autobuses>
+  <Autobus>
+    <Codigo>BUS001</Codigo>
+    <Placa>ABC123</Placa>
+    <Tipo>Microbus</Tipo>
+    <IdChofer>CH001</IdChofer>
+    <IdSocio>SO001</IdSocio>
+  </Autobus>
+  <Autobus>
+    <Codigo>asdasd</Codigo>
+    <Placa>AFG-455</Placa>
+    <Tipo>Coaster</Tipo>
+    <IdChofer>118090235</IdChofer>
+    <IdSocio>1404200000</IdSocio>
+  </Autobus>
+  <Autobus>
+    <Codigo>BUSS002</Codigo>
+    <Placa>ABC123</Placa>
+    <Tipo>Buseta</Tipo>
+    <IdChofer>458529603</IdChofer>
+    <IdSocio>123456789</IdSocio>
+  </Autobus>
+</Autobuses>
